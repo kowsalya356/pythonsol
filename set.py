@@ -69,6 +69,3 @@ if alphabet.issubset(set(s.lower())):
 else:
     print("Not a Pangram")
 
-#add 80 and 90 using update
-s={12,89}
-print(s.update(80,90))
